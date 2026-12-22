@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "commander": "^14.0.3",
-    "glob": "^13.0.6",
+    "glob": "^15.0.9",
     "ts-blank-space": "^0.7.0",
     "typescript": "^5.9.3"
   },
